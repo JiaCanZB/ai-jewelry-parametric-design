@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env*
+*.pem
+private/
+out/
+.venv/
+*.blend*
+*.step
+*.stl
+*.glb
+*.jpg
+*.png
+*.mp4
