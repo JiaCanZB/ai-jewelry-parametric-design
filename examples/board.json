@@ -1,0 +1,6 @@
+{
+  "drawing": {"camera": "front", "frames": 48},
+  "setting": {"camera": "profile", "frames": 72},
+  "macro": {"camera": "detail", "frames": 48},
+  "hero": {"camera": "three-quarter", "frames": 72}
+}

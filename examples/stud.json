@@ -1,0 +1,18 @@
+{
+  "project": "demo-a",
+  "template": "step-four",
+  "unit": "mm",
+  "source": "synthetic",
+  "mode": "rehearsal",
+  "length": 8,
+  "width": 6,
+  "height": 4,
+  "gap_mm": 1.3,
+  "tilt_deg": 8,
+  "color": "green",
+  "accent_rows": 1,
+  "accent_pattern": "halo",
+  "accent_color": "blue",
+  "finish": "polished",
+  "layout": "pair"
+}
